@@ -1,0 +1,24 @@
+filename,notebook_step,chart_title,notebook_cell_index_zero_based,width_px,height_px,file_size_bytes
+Step_012_Annual_Agreement_Volume_Visualization.png,12,Annual Agreement Volume Visualization,4,1289,690,44401
+Step_014_Monthly_Agreement_Volume_Visualization.png,14,Monthly Agreement Volume Visualization,6,1590,690,102522
+Step_017_Daily_Agreement_Volume_Visualization_December_2025.png,17,Daily Agreement Volume Visualization – December 2025,9,1489,690,49921
+Step_023_Factor_Distribution_Visualization.png,23,Factor Distribution Visualization,15,1489,592,43215
+Step_035_Analyze_Agreement_Amount_and_Original_Cost_Relationship.png,35,Analyze Agreement Amount and Original Cost Relationship,23,1020,690,90416
+Step_063_Analyze_Numerical_Feature_Correlations.png,63,Analyze Numerical Feature Correlations,43,853,690,47355
+Step_065_Visualize_Financial_Features_by_Outcome.png,65,Visualize Financial Features by Outcome,45,1790,623,59522
+Step_068_Visualize_Dealer_Risk_and_Agreement_Volume.png,68,Visualize Dealer Risk and Agreement Volume,48,1189,690,81545
+Step_071_Visualize_Agreement_Maturity_and_Charged_Off_Trends.png,71,Visualize Agreement Maturity and Charged-Off Trends,51,1289,690,59244
+Step_073_Visualize_Monthly_Charged_Off_Rates.png,73,Visualize Monthly Charged-Off Rates,53,1290,690,74195
+Step_077_Visualize_State_Level_Charged_Off_Rates.png,77,Visualize State-Level Charged-Off Rates,57,1290,989,102110
+Step_079_Visualize_State_Level_Risk_Across_Years.png,79,Visualize State-Level Risk Across Years,59,1106,690,66010
+Step_107_Diagnose_Model_Performance_and_Feature_Importance.png,107,Diagnose Model Performance and Feature Importance,81,989,590,42695
+Step_111_Analyze_Classification_Thresholds.png,111,Analyze Classification Thresholds,85,989,590,69008
+Step_114_Evaluate_Probability_Calibration.png,114,Evaluate Probability Calibration,88,889,690,57905
+Step_119_Investigate_Yearly_Outcome_Composition.png,119,Investigate Yearly Outcome Composition,93,1187,690,46317
+Step_121_Compare_Charge_Off_Timing_Across_Origination_Years.png,121,Compare Charge-Off Timing Across Origination Years,95,1089,590,36394
+Step_122_Measure_Post_24_Month_Observation_Time.png,122,Measure Post-24-Month Observation Time,96,989,590,31017
+Step_142_Calculate_SHAP_Feature_Importance_for_CatBoost.png,142,Calculate SHAP Feature Importance for CatBoost,116,1089,690,57100
+Step_143_Compare_SHAP_Contributions_by_Actual_Outcome.png,143,Compare SHAP Contributions by Actual Outcome,117,1189,690,53881
+Step_146_Compare_Calibration_Across_Models.png,146,Compare Calibration Across Models,120,989,790,81630
+Step_151_Estimate_Cumulative_Incidence_Using_Aalen_Johansen.png,151,Estimate Cumulative Incidence Using Aalen-Johansen,125,1189,690,78331
+Step_152_Compare_Competing_Risk_Incidence_Across_Origination_Cohorts.png,152,Compare Competing-Risk Incidence Across Origination Cohorts,126,1189,690,82659

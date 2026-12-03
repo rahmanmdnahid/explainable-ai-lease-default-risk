@@ -1,0 +1,9 @@
+Metric,Value
+Original dataset records,68655
+Final survival analysis records,68617
+Invalid date records excluded,38
+Same-day closures retained,898
+Fixed 24-month cohort records,39076
+24-month charge-off positives,9255
+24-month no observed charge-off,29821
+24-month charge-off prevalence percent,23.68

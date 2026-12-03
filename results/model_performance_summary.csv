@@ -1,0 +1,12 @@
+Dataset,Model,Metric,Value
+Validation,Original CatBoost,ROC-AUC,0.6005
+Validation,Original CatBoost,PR-AUC,0.3134
+Validation,Original CatBoost,Brier score,0.2458
+2024 chronological test,Original CatBoost,ROC-AUC,0.5174
+2024 chronological test,Original CatBoost,PR-AUC,0.0900
+2024 chronological test,Original CatBoost,Brier score,0.2146
+2024 chronological test,Original CatBoost,Log loss,0.6135
+2024 chronological test,Original CatBoost,Mean predicted risk,0.4219
+2024 chronological test,Observed prevalence,Charge-off prevalence,0.0788
+2024 chronological test,No-skill baseline,ROC-AUC,0.5000
+2024 chronological test,No-skill baseline,PR-AUC,0.0788
